@@ -1,0 +1,78 @@
+*{
+    padding:0px;
+    margin: 0px;
+    list-style: none;
+    text-decoration: none;
+}
+
+:root{
+    --color-principal: #243B36;
+    --fondo: #F5F3ED;
+    --tarjetas: #FFFFFF;
+    --botones: #D58A65;
+    --texto-secundario: #65746D;
+    --bordes-separadores: #DFE4DC;
+
+    
+}
+.navegacio-menu{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    background-color: var(--fondo);
+    box-sizing: border-box;
+    padding:0px 16px;
+    position: fixed;
+    top:0px;
+    left:0px;
+    width: 100vw;
+    z-index: 1;
+}
+.navegacio-llista{
+    display: flex;
+    gap:32px;
+    flex-flow: row wrap;
+}
+.navegacio-llista a{
+    width: 100px;
+    height: 30px;
+    padding:8px 12px;
+    display: inline-block;
+    font-size: 1.2em;
+    border-radius: 8px;
+    text-align: center;
+    color: var(--color-principal);
+    transition: transform 0.5s ease;
+}
+.navegacio-llista a:hover{
+    transform: scale(1.2);
+}
+.navegacio-llista a:active{
+    color:var(--botones);
+}
+.botones{
+    display:flex;
+    flex-flow: row wrap;
+    gap: 12px;
+    align-items: center;
+}
+main{
+     margin:0px 0px 70px 0px; /*Necessario para separarlo de la nav que se sale del flujo del doc con fixed position */
+}
+.botones button:first-child{
+    background-color: var(--tarjetas);
+    color: var(--color-principal);
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor:pointer;
+}
+.botones button:last-child{
+    background-color: var(--botones);
+    color:white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor:pointer;
+
+}
