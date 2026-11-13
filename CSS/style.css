@@ -23,7 +23,7 @@
     flex-flow: column nowrap;
     align-items: center;
     gap: 10px;
-    min-height: 200px;
+    min-height: 160px;
     background-color: var(--fondo);
     padding: 10px 16px;
     position: fixed;
@@ -92,7 +92,7 @@
 
 
 main {
-    margin-top: 200px;
+    margin-top: 160px;
 }
 
 #OracleLogo {
@@ -111,7 +111,12 @@ main {
         flex-flow: row nowrap;
         gap: 8px;
     }
-
+    .navegacio-menu {
+        min-height: 100px;
+    }
+    main {
+        margin-top: 100px;
+    }
     .navegacio-llista a {
         width: auto;
         padding: 4px 6px;
@@ -123,7 +128,7 @@ main {
 @media (min-width: 767px) {
 
     .navegacio-menu {
-        min-height: 150px;
+        min-height: 100px;
         flex-flow: row nowrap;
         justify-content: space-between;
         gap: 12px;
@@ -134,7 +139,7 @@ main {
     }
 
     main {
-        margin-top: 150px;
+        margin-top: 100px;
     }
 
     .botones {
