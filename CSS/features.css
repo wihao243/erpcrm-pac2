@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 70px 0;
+    font-family: 'Courier New', serif;
+}
+
+.contenedor-info {
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(to bottom, var(--fondo), var(--color-principal) 10%);
+    padding: 20px;
+    font-size: clamp(1rem, 2vw, 2rem);
+    color: var(--texto-secundario);
+    text-align: center;
+}
+
+.contenedor-tarjetas {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 25px;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta h3 {
+    margin-top: 0;
+    color: #333333;
+}
+
+.tarjeta p {
+    color: #666666;
+    line-height: 1.5;
+}
