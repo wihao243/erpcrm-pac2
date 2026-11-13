@@ -1,78 +1,174 @@
-*{
-    padding:0px;
-    margin: 0px;
+
+* {
+    padding: 0;
+    margin: 0;
     list-style: none;
     text-decoration: none;
+    box-sizing: border-box;
 }
 
-:root{
+:root {
     --color-principal: #243B36;
     --fondo: #F5F3ED;
     --tarjetas: #FFFFFF;
     --botones: #D58A65;
     --texto-secundario: #65746D;
     --bordes-separadores: #DFE4DC;
-
-    
 }
-.navegacio-menu{
+
+/* NAVBAR */
+
+.navegacio-menu {
     display: flex;
-    flex-flow: row wrap;
-    justify-content: space-between;
+    flex-flow: column nowrap;
     align-items: center;
-    height: 70px;
+    gap: 10px;
+    min-height: 200px;
     background-color: var(--fondo);
-    box-sizing: border-box;
-    padding:0px 16px;
+    padding: 10px 16px;
     position: fixed;
-    top:0px;
-    left:0px;
-    width: 100vw;
+    top: 0;
+    left: 0;
+    width: 100%;
     z-index: 1;
 }
-.navegacio-llista{
-    display: flex;
-    gap:32px;
-    flex-flow: row wrap;
+
+.navegacio-llista {
+    display: grid;
+    grid-template-columns: repeat(2, 100px);
+    gap: 8px;
+    justify-content: center;
 }
-.navegacio-llista a{
-    width: 100px;
-    height: 30px;
-    padding:8px 12px;
+
+.li-elemento {
+    display: block;
+}
+
+.navegacio-llista a {
+    width: 100%;
+    min-height: 30px;
+    padding: 3px 4px;
     display: inline-block;
-    font-size: 1.2em;
+    font-size: clamp(1rem, 2vw, 2rem);
     border-radius: 8px;
     text-align: center;
     color: var(--color-principal);
     transition: transform 0.5s ease;
 }
-.navegacio-llista a:hover{
-    transform: scale(1.2);
+
+.navegacio-llista a:hover {
+    transform: scale(1.1);
 }
-.navegacio-llista a:active{
-    color:var(--botones);
+
+.navegacio-llista a:active {
+    color: var(--botones);
 }
-.botones{
-    display:flex;
+
+/* BOTONES */
+
+.botones {
+    display: flex;
     flex-flow: row wrap;
     gap: 12px;
     align-items: center;
+    justify-content: center;
 }
-main{
-     margin:0px 0px 70px 0px; /*Necessario para separarlo de la nav que se sale del flujo del doc con fixed position */
-}
-.botones button:first-child{
+
+.botones button:first-child {
     background-color: var(--tarjetas);
     color: var(--color-principal);
-    padding: 10px 16px;
+    padding: 5px 8px;
     border-radius: 8px;
-    cursor:pointer;
+    cursor: pointer;
 }
-.botones button:last-child{
-    background-color: var(--botones);
-    color:white;
-    padding: 10px 16px;
-    border-radius: 8px;
-    cursor:pointer;
 
+.botones button:last-child {
+    background-color: var(--botones);
+    color: white;
+    padding: 5px 8px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+main {
+    margin-top: 200px;
+}
+
+#OracleLogo {
+    width: 100%;
+    max-width: 170px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* MOVIL: desde 480px */
+
+@media (min-width: 480px) {
+
+    .navegacio-llista {
+        display: flex;
+        flex-flow: row nowrap;
+        gap: 8px;
+    }
+
+    .navegacio-llista a {
+        width: auto;
+        padding: 4px 6px;
+    }
+}
+
+/* TABLET Y ESCRITORIO */
+
+@media (min-width: 767px) {
+
+    .navegacio-menu {
+        min-height: 150px;
+        flex-flow: row nowrap;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .navegacio-llista {
+        gap: 16px;
+    }
+
+    main {
+        margin-top: 150px;
+    }
+
+    .botones {
+        flex-flow: row nowrap;
+
+    }
+}
+
+/* ESCRITORIO GRANDE */
+
+@media (min-width: 1024px) {
+
+    .navegacio-menu {
+        height: 70px;
+        min-height: 70px;
+    }
+
+
+
+    .navegacio-llista a {
+        padding: 8px 12px;
+    }
+
+    main {
+        margin-top: 70px;
+    }
+
+    #OracleLogo {
+        width: auto;
+        height: 50px;
+    }
+
+    .botones button:first-child,
+    .botones button:last-child {
+        padding: 10px 16px;
+    }
 }
