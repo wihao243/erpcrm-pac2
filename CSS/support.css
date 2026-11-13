@@ -1,0 +1,107 @@
+body {
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 140px 0;
+    font-family: 'Courier New', serif;
+}
+
+.contenedor-info {
+    background-image: linear-gradient(to bottom, var(--fondo), rgba(0, 0, 0, 0.7) 30%), url('../img/Emprendedores.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    font-size: clamp(1rem, 2vw, 2rem);
+    color: var(--texto-secundario);
+    text-align: center;
+}
+
+.contenedor-precios {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Permite que las cajas bajen de línea ordenadamente en pantallas pequeñas */
+    background: linear-gradient(to bottom, var(--color-principal), var(--bordes-separadores) 50%);
+    padding: 40px 20px;
+    font-size: clamp(1rem, 2vw, 2rem);
+    color: var(--texto-secundario);
+    text-align: center;
+    gap: 20px;
+}
+
+.precios {
+    font-size: 18px;
+    border: 3px solid black;
+    border-radius: 10px;
+    width: 250px;
+    padding: 15px;
+    color: black;
+    background-color: white;
+    box-shadow: 5px 5px 10px black;
+    transition: transform 0.3s ease;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.precios:hover {
+    transform: scale(1.03);
+}
+
+.precios h4 {
+    margin-top: 0;
+    color: #333333;
+}
+
+.precios p {
+    color: #666666;
+    line-height: 1.4;
+    font-size: 15px;
+}
+
+.boton-precio {
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 8px;
+    margin: 5px;
+    background-color: gray;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.boton-precio:hover {
+    transform: scale(1.03);
+}
+
+.boton-precio:active {
+    background-color: black;
+    color: white;
+}
+
+/* MEDIA QUERIES RESPONSIVAS */
+
+@media (min-width: 480px) {
+    body {
+        padding: 120px 0;
+    }
+}
+
+/* TABLET Y ESCRITORIO */
+@media (min-width: 767px) {
+    body {
+        padding: 100px 0;
+    }
+}
+
+/* ESCRITORIO GRANDE */
+@media (min-width: 1024px) {
+    body {
+        padding: 70px 0;
+    }
+}
