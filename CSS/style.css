@@ -76,7 +76,7 @@
 
 .botones button:first-child {
     background-color: var(--tarjetas);
-    color: var(--color-principal);
+    color: var(--texto-secundario);
     padding: 5px 8px;
     border-radius: 8px;
     cursor: pointer;
@@ -84,7 +84,7 @@
 
 .botones button:last-child {
     background-color: var(--botones);
-    color: white;
+    color: var(--tarjetas);
     padding: 5px 8px;
     border-radius: 8px;
     cursor: pointer;
