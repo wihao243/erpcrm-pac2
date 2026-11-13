@@ -18,10 +18,11 @@ body {
 
 .contenedor-tarjetas {
     display: flex;
-    padding: 20px;
+    padding: 50px 0;
     gap: 20px;
     justify-content: center;
     flex-wrap: wrap;
+    background: linear-gradient(to bottom, var(--color-principal), var(--texto-secundario) 10%);
 }
 
 .tarjeta {

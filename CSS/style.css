@@ -8,12 +8,12 @@
 }
 
 :root {
-    --color-principal: #243B36;
-    --fondo: #F5F3ED;
-    --tarjetas: #FFFFFF;
-    --botones: #D58A65;
-    --texto-secundario: #65746D;
-    --bordes-separadores: #DFE4DC;
+    --color-principal: #403C38;
+    --fondo: #C74634;
+    --tarjetas: #312D2A;
+    --botones: #F1EFED;
+    --texto-secundario: #E9E9E9;
+    --bordes-separadores: #F1B13F;
 }
 
 /* NAVBAR */
