@@ -52,7 +52,7 @@
     font-size: clamp(1rem, 2vw, 2rem);
     border-radius: 8px;
     text-align: center;
-    color: var(--color-principal);
+    color: var(--texto-secundario);
     transition: transform 0.5s ease;
 }
 
