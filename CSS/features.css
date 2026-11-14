@@ -1,10 +1,3 @@
-body {
-    background-color: #f4f7f6;
-    margin: 0;
-    padding: 180px 0;
-    font-family: 'Courier New', serif;
-}
-
 .contenedor-info {
     display: flex;
     justify-content: center;
@@ -17,7 +10,7 @@ body {
 
 .contenedor-tarjetas {
     display: flex;
-    padding: 50px 0;
+    padding: 50px 20px;
     gap: 20px;
     justify-content: center;
     flex-wrap: wrap;
@@ -46,38 +39,4 @@ body {
 .tarjeta p {
     color: #666666;
     line-height: 1.5;
-}
-
-@media (min-width: 480px) {
-    body {
-        font-family: Arial, sans-serif;
-        background-color: #f4f7f6;
-        margin: 0;
-        padding: 140px 0;
-        font-family: 'Courier New', serif;
-    }
-}
-
-/* TABLET Y ESCRITORIO */
-
-@media (min-width: 767px) {
-    body {
-        font-family: Arial, sans-serif;
-        background-color: #f4f7f6;
-        margin: 0;
-        padding: 100px 0;
-        font-family: 'Courier New', serif;
-    }
-}
-
-/* ESCRITORIO GRANDE */
-
-@media (min-width: 1024px) {
-    body {
-        font-family: Arial, sans-serif;
-        background-color: #f4f7f6;
-        margin: 0;
-        padding: 70px 0;
-        font-family: 'Courier New', serif;
-    }
 }
