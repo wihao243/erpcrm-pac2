@@ -288,33 +288,6 @@ main {
     .botones {
         flex-flow: row nowrap;
     }
-}
-
-/* ORDENADOR GRANDE */
-
-@media (min-width: 1024px) {
-    .navegacio-menu {
-        height: 70px;
-        min-height: 70px;
-    }
-
-    .navegacio-llista a {
-        padding: 8px 12px;
-    }
-
-    main {
-        margin-top: 70px;
-    }
-
-    #OracleLogo {
-        width: auto;
-        height: 50px;
-    }
-}
-
-/* MOVIL */
-
-@media (max-width: 600px) {
     #contenedor-info {
         grid-template-columns: 1fr;
         grid-template-rows: auto auto auto;
@@ -339,5 +312,27 @@ main {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 25px 15px;
         padding: 25px 15px 15px;
+    }
+}
+
+/* ORDENADOR GRANDE */
+
+@media (min-width: 1024px) {
+    .navegacio-menu {
+        height: 70px;
+        min-height: 70px;
+    }
+
+    .navegacio-llista a {
+        padding: 8px 12px;
+    }
+
+    main {
+        margin-top: 70px;
+    }
+
+    #OracleLogo {
+        width: auto;
+        height: 50px;
     }
 }
