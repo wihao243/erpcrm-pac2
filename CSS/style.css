@@ -1,4 +1,3 @@
-
 * {
     padding: 0;
     margin: 0;
@@ -17,17 +16,14 @@
     --bordes-separadores: #F1B13F;
 }
 
-/* ESPACIO PARA EL MENU FIJO */
 body {
     background-color: #f4f7f6;
     padding-top: 215px;
 }
 
-/* NAVBAR */
-
 .navegacio-menu {
     display: flex;
-    flex-flow: column nowrap;
+    flex-direction: column;
     align-items: center;
     gap: 10px;
     min-height: 215px;
@@ -52,10 +48,10 @@ body {
 }
 
 .navegacio-llista a {
+    display: inline-block;
     width: 100%;
     min-height: 30px;
     padding: 3px 4px;
-    display: inline-block;
     font-size: clamp(1rem, 2vw, 2rem);
     border-radius: 8px;
     text-align: center;
@@ -71,14 +67,18 @@ body {
     color: var(--botones);
 }
 
-/* BOTONES NAVBAR */
-
 .botones {
     display: flex;
-    flex-flow: row wrap;
+    flex-wrap: wrap;
     gap: 12px;
     align-items: center;
     justify-content: center;
+}
+
+.botones button {
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
 }
 
 .botones button:first-child {
@@ -91,43 +91,27 @@ body {
     color: var(--tarjetas);
 }
 
-.botones button:first-child,
-.botones button:last-child {
-    padding: 10px 16px;
-    border-radius: 8px;
-    cursor: pointer;
-}
-
-main {
-    margin-top: 0;
-}
-
 #OracleLogo {
     width: 100%;
     max-width: 170px;
+    max-height: 60px;
     height: auto;
     object-fit: contain;
-    max-height: 60px;
 }
 
-/* INTRODUCCION */
-
 #contenedor-info {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    align-items: center;
     border: 1px solid var(--bordes-separadores);
     background-color: var(--color-principal);
     border-radius: 8px;
     padding: 20px;
     margin: 0 10px;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    grid-template-rows: auto auto;
-    gap: 15px;
-    align-items: center;
 }
 
 #titulo-principal {
-    grid-column: 1 / 3;
-    grid-row: 1 / 2;
     text-align: center;
     margin: 10px 0;
     color: var(--texto-secundario);
@@ -135,35 +119,27 @@ main {
 }
 
 .texto-secundario {
-    grid-column: 1 / 3;
-    grid-row: 2 / 3;
     color: var(--texto-secundario);
     font-size: clamp(0.9rem, 1.2vw, 1.2rem);
     line-height: 1.6;
 }
 
 .introduccion-imagen {
-    grid-column: 3 / 4;
-    grid-row: 1 / 3;
     display: flex;
     justify-content: center;
     align-items: center;
-    min-width: 0;
 }
 
 .introduccion-imagen img {
-    display: block;
     width: 100%;
-    max-width: 420px;
+    max-width: 320px;
     height: auto;
     object-fit: contain;
 }
 
-/* BOTONES INTRODUCCION */
-
 .introduccion-botones {
     display: flex;
-    flex-flow: row wrap;
+    flex-direction: column;
     gap: 12px;
     justify-content: center;
     align-items: center;
@@ -177,7 +153,7 @@ main {
     border-radius: 10px;
     font-size: clamp(0.9rem, 1.2vw, 1rem);
     text-align: center;
-    transition: transform 0.3s ease, background-color 0.3s ease;
+    transition: transform 0.3s ease;
 }
 
 .introduccion-botones a:first-child {
@@ -194,15 +170,17 @@ main {
     transform: scale(1.05);
 }
 
-/* FOOTER */
-
 .footer {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 20px;
+    grid-template-columns: 1fr;
+    gap: 25px;
     background-color: var(--fondo);
-    padding: 30px 25px 15px;
+    padding: 25px 20px 15px;
     margin-top: 30px;
+}
+
+.footer-columna {
+    text-align: center;
 }
 
 .footer-columna h3 {
@@ -218,12 +196,13 @@ main {
 .footer-columna ul {
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 10px;
 }
 
 .footer-columna ul a {
     color: var(--texto-secundario);
-    font-size: clamp(0.9rem, 1.2vw, 1.05rem);
+    font-size: clamp(0.85rem, 1.2vw, 1.05rem);
     transition: color 0.3s ease;
 }
 
@@ -245,34 +224,180 @@ main {
     padding-top: 5px;
 }
 
-/* TABLET Y MOVIL */
+#recursos-soporte,
+#preguntas-frecuentes {
+    margin: 30px 10px;
+}
+
+#recursos-soporte h2,
+#preguntas-frecuentes h2 {
+    text-align: center;
+    color: var(--texto-secundario);
+    background-color: var(--color-principal);
+    border: 1px solid var(--bordes-separadores);
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.tarjeta {
+    background-color: var(--color-principal);
+    border: 1px solid var(--bordes-separadores);
+    border-radius: 8px;
+    padding: 15px;
+    color: var(--texto-secundario);
+}
+
+.contenedor-info {
+    background-image: linear-gradient(to bottom, var(--fondo), rgba(0, 0, 0, 0.7) 30%), url('../img/Emprendedores.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    font-size: clamp(1rem, 2vw, 2rem);
+    color: var(--texto-secundario);
+}
+
+.contenedor-precios {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(to bottom, var(--color-principal), var(--bordes-separadores) 50%);
+    padding: 15px;
+    font-size: clamp(1rem, 2vw, 2rem);
+    color: var(--texto-secundario);
+    text-align: center;
+}
+
+.precios {
+    font-size: 20px;
+    border: 3px solid black;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 320px;
+    padding: 10px;
+    color: black;
+    background-color: white;
+    box-shadow: 5px 5px 10px black;
+    transition: transform 0.3s ease;
+    margin: 10px 0;
+}
+
+.precios:hover {
+    transform: scale(1.03);
+}
+
+.boton-precio {
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 5px;
+    margin: 5px;
+    background-color: gray;
+    transition: transform 0.3s ease;
+}
+
+.boton-precio:hover {
+    transform: scale(1.03);
+}
+
+.boton-precio:active {
+    background-color: black;
+    color: white;
+}
 
 @media (min-width: 480px) {
     body {
         padding-top: 200px;
     }
 
-    .navegacio-llista {
-        display: flex;
-        flex-flow: row nowrap;
-        gap: 8px;
-    }
-
     .navegacio-menu {
         min-height: 200px;
+    }
+
+    .navegacio-llista {
+        display: flex;
+        gap: 8px;
     }
 
     .navegacio-llista a {
         width: auto;
         padding: 4px 6px;
     }
+
+    .footer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-columna ul {
+        align-items: flex-start;
+    }
+
+    .footer-columna {
+        text-align: left;
+    }
 }
 
-/* TABLET Y ORDENADOR */
-
 @media (min-width: 601px) {
-    .footer {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
+    .contenedor-tarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 768px) {
+    #contenedor-info {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-rows: auto auto;
+    }
+
+    #titulo-principal,
+    .texto-secundario {
+        grid-column: 1 / 3;
+    }
+
+    #titulo-principal {
+        grid-row: 1;
+    }
+
+    .texto-secundario {
+        grid-row: 2;
+    }
+
+    .introduccion-imagen {
+        grid-column: 3;
+        grid-row: 1 / 3;
+    }
+
+    .introduccion-imagen img {
+        max-width: 420px;
+    }
+
+    .introduccion-botones {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .contenedor-precios {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .precios {
+        width: 40%;
+        max-width: 280px;
+        margin: 10px;
     }
 }
 
@@ -283,7 +408,7 @@ main {
 
     .navegacio-menu {
         min-height: 100px;
-        flex-flow: row nowrap;
+        flex-direction: row;
         justify-content: space-between;
         gap: 12px;
     }
@@ -293,11 +418,13 @@ main {
     }
 
     .botones {
-        flex-flow: row nowrap;
+        flex-wrap: nowrap;
+    }
+
+    .footer {
+        grid-template-columns: repeat(4, 1fr);
     }
 }
-
-/* ORDENADOR GRANDE */
 
 @media (min-width: 1024px) {
     body {
@@ -317,34 +444,13 @@ main {
         width: auto;
         height: 50px;
     }
-}
 
-/* MOVIL */
-
-@media (max-width: 600px) {
-    #contenedor-info {
-        grid-template-columns: 1fr;
-        grid-template-rows: auto auto auto;
+    .contenedor-precios {
+        padding: 40px 20px;
     }
 
-    #titulo-principal,
-    .texto-secundario,
-    .introduccion-imagen {
-        grid-column: 1 / -1;
-        grid-row: auto;
-    }
-
-    .introduccion-imagen img {
-        max-width: 320px;
-    }
-
-    .introduccion-botones {
-        flex-flow: column wrap;
-    }
-
-    .footer {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 25px 15px;
-        padding: 25px 15px 15px;
+    .precios {
+        width: 250px;
+        margin: 0;
     }
 }

@@ -1,117 +1,200 @@
 <!DOCTYPE html>
-<html lang="es">
+<html>
 
 <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <title>Oracle NetSuite - Pricing</title>
-    <meta name="description" content="">
-    <meta name="author" content="Jia Hao">
+    <meta name="description" content="Planes y precios de Oracle NetSuite ERP">
+    <meta name="author" content="Jia Hao y Leo Pinies">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!-- Para normalizarlo y que se vea igual en distintos navegadores: -->
+
     <link rel="stylesheet" href="https://necolas.github.io/normalize.css/8.0.1/normalize.css">
-    <link rel="stylesheet" href="../../CSS/style.css">
-    <link rel="stylesheet" href="../../CSS/pricing.css">
+    <link rel="stylesheet" href="/CSS/style.css">
+    <link rel="stylesheet" href="/CSS/pricing.css">
 </head>
 
 <body>
+
     <header>
         <nav class="navegacio-menu">
-            <img src="../../img/LogoOracle.png" id="OracleLogo" alt="Logo-Web">
+
+            <a href="/html/Freshsales/pricing.html">
+                <img src="/img/LogoOracle.png" id="OracleLogo" alt="Logo Oracle">
+            </a>
+
             <ul class="navegacio-llista">
-                <li><a href="../../index.html">Home</a></li>
-                <li><a href="./features.html">Features</a></li>
-                <li><a href="./pricing.html">Pricing</a></li>
-                <li><a href="./support.html">Support</a></li>
+                <li><a href="/index.html">Home</a></li>
+                <li><a href="/html/Oracle%20Netsuite/features.html">Features</a></li>
+                <li><a href="/html/Oracle%20Netsuite/pricing.html">Pricing</a></li>
+                <li><a href="/html/Oracle%20Netsuite/support.html">Support</a></li>
             </ul>
+
             <div class="botones">
                 <button>Log in</button>
                 <button>Get started</button>
             </div>
+
         </nav>
     </header>
+
     <main>
-        <div class="contenedor-info">
-            <h1>Oracle NetSuite: El ERP en la Nube <br>#1 para Escalar Tu Negocio</h1>
-        </div>
-        <div class="contenedor-precios">
-            <div class="precios">
-                <h4>Contabilidad y Finanzas Globales</h4>
-                <p>Centralice y agilice sus procesos contables con un libro mayor unificado. Gestión automática de múltiples
-                    subsidiarias, divisas y normativas fiscales internacionales.</p>
-                <div>
-                    <button class="boton-precio"><strong>SOLICITAR PRECIO</strong></button>
+
+        <section class="introduccion">
+
+            <div class="introduccion-texto">
+
+                <div id="contenedor-info">
+
+                    <h1 id="titulo-principal">
+                        Soluciones empresariales adaptadas a tu negocio.
+                    </h1>
+
+                    <p class="texto-secundario">
+                        Oracle NetSuite ofrece un modelo de contratación
+                        flexible que permite a las empresas seleccionar
+                        los módulos y funcionalidades que necesitan.
+
+                        El coste depende de factores como el número de
+                        usuarios, los módulos contratados y las necesidades
+                        específicas de cada organización.
+                    </p>
+
+                    <div class="introduccion-imagen">
+                        <img src="/img/ordenador.png" alt="Panel de Oracle NetSuite">
+                    </div>
+
                 </div>
-            </div>
-            <div class="precios">
-                <h4>Gestión de Clientes (CRM)</h4>
-                <p>Obtenga una visión de 360 grados de sus clientes. Automatice el ciclo completo de ventas, desde la
-                    oportunidad hasta la gestión de pedidos y el servicio de atención al cliente.</p>
-                <div>
-                    <button class="boton-precio"><strong>SOLICITAR PRECIO</strong></button>
+
+                <div class="introduccion-botones">
+                    <a href="#planes">Consultar planes</a>
+                    <a href="/html/Oracle%20Netsuite/features.html">Ver características</a>
                 </div>
+
             </div>
-            <div class="precios">
-                <h4>Cadena de Suministro y WMS</h4>
-                <p>Optimice la gestión de inventario y almacenes en tiempo real. Planifique la demanda y ejecute el
-                    cumplimiento de pedidos de forma eficiente, reduciendo costes operativos.</p>
-                <div>
-                    <button class="boton-precio"><strong>SOLICITAR PRECIO</strong></button>
+
+        </section>
+
+        <section id="planes">
+
+            <h2>Modalidades de contratación</h2>
+
+            <div class="contenedor-tarjetas">
+
+                <div class="tarjeta">
+                    <h3>Suite básica</h3>
+                    <p>
+                        Solución orientada a empresas que necesitan
+                        centralizar sus operaciones financieras,
+                        contabilidad y gestión empresarial.
+                    </p>
                 </div>
-            </div>
-            <div class="precios">
-                <h4>Producción y Automatización</h4>
-                <p>Simplifique la gestión de fabricación, desde listas de materiales (BOM) y órdenes de trabajo hasta el
-                    control de planta y la planificación de recursos.</p>
-                <div>
-                    <button class="boton-precio"><strong>SOLICITAR PRECIO</strong></button>
+
+                <div class="tarjeta">
+                    <h3>Suite avanzada</h3>
+                    <p>
+                        Amplía las funcionalidades de gestión mediante
+                        módulos adicionales para inventarios, ventas,
+                        compras y otras áreas empresariales.
+                    </p>
                 </div>
+
+                <div class="tarjeta">
+                    <h3>Suite empresarial</h3>
+                    <p>
+                        Orientada a organizaciones con necesidades
+                        complejas, múltiples departamentos y operaciones
+                        en diferentes países.
+                    </p>
+                </div>
+
             </div>
-        </div>
+
+        </section>
+
+        <section id="precios">
+
+            <h2>¿Cómo se calcula el precio?</h2>
+
+            <div class="contenedor-tarjetas">
+
+                <div class="tarjeta">
+                    <h3>Número de usuarios</h3>
+                    <p>
+                        El número de personas que necesitan acceder
+                        a la plataforma influye en el coste de la licencia.
+                    </p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Módulos contratados</h3>
+                    <p>
+                        Las funcionalidades adicionales y los módulos
+                        seleccionados afectan al precio final.
+                    </p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Personalización</h3>
+                    <p>
+                        Las adaptaciones, integraciones y necesidades
+                        específicas de cada empresa pueden modificar
+                        el coste de implantación.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="introduccion-botones">
+                <a href="https://www.netsuite.com/">Consultar Oracle NetSuite</a>
+                <a href="/html/Oracle%20Netsuite/support.html">Solicitar información</a>
+            </div>
+
+        </section>
+
     </main>
 
     <footer class="footer">
 
-            <div class="footer-columna" id="Index">
-                <h3><a href="../../index.html">Home</a></h3>
-                <ul>
-                    <li><a href="../../index.html#link-intro-texto">Introducción</a></li>
-                    <li><a href="../../index.html#contenedor-info">Presentación Oracle</a></li>
-                </ul>
-            </div>
+        <div class="footer-columna" id="Index">
+            <h3><a href="/index.html">Home</a></h3>
+            <ul>
+                <li><a href="/index.html#link-intro-texto">Introducción</a></li>
+                <li><a href="/index.html#contenedor-info">Presentación Oracle</a></li>
+            </ul>
+        </div>
 
-            <div class="footer-columna" id="Features">
-                <h3><a href="./features.html">Features</a></h3>
-                <ul>
-                    <li><a href="./features.html#link-contenedor-features">Introducción
-                            características</a></li>
-                    <li><a href="./features.html#link-contenedor-tarjetas-features">Resumen
-                            características</a></li>
-                </ul>
-            </div>
+        <div class="footer-columna" id="Features">
+            <h3><a href="/html/Oracle%20Netsuite/features.html">Features</a></h3>
+            <ul>
+                <li><a href="/html/Oracle%20Netsuite/features.html#link-contenedor-features">Introducción características</a></li>
+                <li><a href="/html/Oracle%20Netsuite/features.html#link-contenedor-tarjetas-features">Resumen características</a></li>
+            </ul>
+        </div>
 
-            <div class="footer-columna" id="Pricing">
-                <h3><a href="./pricing.html">Pricing</a></h3>
-                <ul>
-                    <li><a href="./pricing.html">Planes y precios</a></li>
-                </ul>
-            </div>
+        <div class="footer-columna" id="Pricing">
+            <h3><a href="/html/Oracle%20Netsuite/pricing.html">Pricing</a></h3>
+            <ul>
+                <li><a href="#planes">Modalidades de contratación</a></li>
+                <li><a href="#precios">Factores del precio</a></li>
+            </ul>
+        </div>
 
-            <div class="footer-columna" id="Support">
-                <h3><a href="./support.html">Support</a></h3>
-                <ul>
-                    <li><a href="./support.html">Centro de soporte</a></li>
-                </ul>
-            </div>
+        <div class="footer-columna" id="Support">
+            <h3><a href="/html/Oracle%20Netsuite/support.html">Support</a></h3>
+            <ul>
+                <li><a href="/html/Oracle%20Netsuite/support.html#centro-soporte">Centro de soporte</a></li>
+                <li><a href="/html/Oracle%20Netsuite/support.html#preguntas-frecuentes">Preguntas frecuentes</a></li>
+            </ul>
+        </div>
 
-            <div id="Borde-naranja"></div>
+        <div id="Borde-naranja"></div>
 
-            <p id="texto-final">
-                &copy; 2026 Oracle NetSuite. Leo Pinies y Jia Hao Wang.
-            </p>
+        <p id="texto-final">
+            &copy; 2026 Oracle NetSuite. Leo Pinies y Jia Hao Wang.
+        </p>
 
-        </footer>
+    </footer>
 
 </body>
-
 </html>
